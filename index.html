@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>NavGuard MUSIC AoA</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<script src=
+"https://cdn.plot.ly/plotly-2.30.0.min.js">
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <h1>NavGuard</h1>
+
+        <h2>
+        Real-Time MUSIC AoA Estimation
+        </h2>
+
+        <div id="threeContainer"></div>
+
+        <div class="control-box">
+
+            <label>
+
+                Jammer Angle:
+                <span id="jammerValue">
+                40
+                </span>°
+
+            </label>
+
+            <input
+            type="range"
+            min="0"
+            max="90"
+            value="40"
+            id="jammerSlider">
+
+        </div>
+
+        <div class="info-box">
+
+            <div>
+
+                Actual Angle:
+                <span id="actualAngle">
+                --
+                </span>°
+
+            </div>
+
+            <br>
+
+            <div>
+
+                Estimated Angle:
+                <span id="estimatedAngle">
+                --
+                </span>°
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <div id="musicPlot"></div>
+
+    </div>
+
+</div>
+
+<script type="module"
+src="scene.js"></script>
+
+<script type="module"
+src="main.js"></script>
+
+</body>
+</html>

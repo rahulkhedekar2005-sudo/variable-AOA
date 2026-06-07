@@ -1,0 +1,145 @@
+body{
+
+    margin:0;
+
+    background:#111;
+
+    color:white;
+
+    font-family:Arial;
+}
+
+.container{
+
+    display:flex;
+
+    height:100vh;
+}
+
+/* ============================= */
+/* LEFT PANEL */
+/* ============================= */
+
+.left-panel{
+
+    width:35%;
+
+    background:#1b1b1b;
+
+    padding:20px;
+
+    box-sizing:border-box;
+}
+
+/* ============================= */
+/* RIGHT PANEL */
+/* ============================= */
+
+.right-panel{
+
+    width:65%;
+
+    padding:20px;
+
+    box-sizing:border-box;
+}
+
+/* ============================= */
+/* HEADINGS */
+/* ============================= */
+
+h1{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:10px;
+}
+
+h2{
+
+    text-align:center;
+
+    font-weight:normal;
+
+    color:#aaa;
+
+    margin-bottom:20px;
+}
+
+/* ============================= */
+/* 3D VIEW */
+/* ============================= */
+
+#threeContainer{
+
+    width:100%;
+
+    height:420px;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    background:#000;
+}
+
+/* ============================= */
+/* CONTROL BOX */
+/* ============================= */
+
+.control-box{
+
+    margin-top:20px;
+
+    background:#222;
+
+    padding:15px;
+
+    border-radius:10px;
+}
+
+.control-box label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:18px;
+}
+
+input[type="range"]{
+
+    width:100%;
+}
+
+/* ============================= */
+/* INFO BOX */
+/* ============================= */
+
+.info-box{
+
+    margin-top:20px;
+
+    background:#222;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-size:20px;
+}
+
+/* ============================= */
+/* MUSIC PLOT */
+/* ============================= */
+
+#musicPlot{
+
+    width:100%;
+
+    height:90vh;
+
+    border-radius:10px;
+}
